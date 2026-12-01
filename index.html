@@ -39,7 +39,7 @@
     </a>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: July 23, 2026</p>
+    <p class="updated">Last updated: December 1, 2026</p>
   </div>
 </header>
 
@@ -78,10 +78,14 @@
     <li><strong>Technical data.</strong> When the app requests weather, map, or
       camera data, standard network information (such as your IP address) is visible
       to the services it contacts, as with any internet request.</li>
-    <li><strong>Crash data.</strong> The app sends no crash reports, usage
-      statistics, or diagnostic events to us. We run no crash-reporting or analytics
-      service of our own. The only diagnostic data the app transmits is the ad SDK
-      data described above, and that goes to Google, not to us.</li>
+    <li><strong>Crash and error reports.</strong> When the app crashes or hits a
+      serious error, it sends a technical report to Sentry, a crash-reporting
+      service, so we can find and fix the problem. A report contains the error type
+      and a cleaned-up message, the technical stack trace, the app version and
+      build, your operating system version, and your device model. It does
+      <strong>not</strong> contain your location, saved places, ZIP codes, or typed
+      searches, and it carries no name, email, or account, because the app has none.
+      The app sends no usage statistics or analytics.</li>
     <li><strong>On-device preferences.</strong> Your saved locations and notification
       settings are stored locally on your device. They are not transmitted to us or
       stored on any server we operate.</li>
@@ -119,15 +123,27 @@
   Android settings under <em>Settings &rarr; Privacy &rarr; Ads</em>.</p>
 
   <h2>Crash and diagnostic reporting</h2>
-  <p>We do not operate a crash-reporting or analytics service. This app does not
-  send us crash reports, error events, or usage statistics, and there is no server
-  of ours for them to go to. Diagnostic details about your device and this app are
-  collected by the Google Mobile Ads SDK described under <em>Advertising</em> above
-  and are handled under
-  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>. That
-  ad-related data does not include your name, email, or saved locations, because
-  the app never has your name or email and never sends your saved locations to
-  Google.</p>
+  <p>The app uses <strong>Sentry</strong> (Functional Software, Inc., servers in the
+  United States) to receive crash and error reports from the app. This is the only
+  analytics-like service we use, and it is for fixing bugs, not for tracking you or
+  measuring how you use the app.</p>
+  <p><strong>What a report includes:</strong> the type of error, a message with any
+  place information removed, the technical stack trace, a short trail of recent
+  app and device events (such as the app opening or going to the background), the
+  app version and build, your operating system version, and your device model.</p>
+  <p><strong>What it leaves out:</strong> before a report is sent, the app strips
+  coordinates, ZIP codes, place names you typed, weather station identifiers, and
+  the web addresses the app was requesting (only the site name is kept, for
+  example "api.weather.gov"). Reports do not include screenshots, screen
+  recordings, your name, email, advertising ID, or your device's custom name, and
+  Sentry is set not to store your IP address or derive a location from it. The
+  app does not record taps or what is on your screen.</p>
+  <p>Sentry handles reports under
+  <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">its own privacy policy</a>
+  and keeps them for a limited time before they are deleted. Separately, diagnostic
+  details about your device and this app are collected by the Google Mobile Ads SDK
+  described under <em>Advertising</em> above and handled under
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
 
   <h2>Notifications</h2>
   <p>If you enable them, the app sends weather heads-up notifications from your home
@@ -152,7 +168,8 @@
   <h2>Data retention &amp; security</h2>
   <p>Your preferences remain on your device until you delete them or uninstall the
   app. Data sent to the services above is transmitted over encrypted (HTTPS)
-  connections and retained by those services under their own policies.</p>
+  connections and retained by those services under their own policies, including
+  Sentry for crash reports.</p>
 
   <h2>Changes to this policy</h2>
   <p>We may update this policy as the app evolves. Material changes will be reflected
